@@ -1,0 +1,26 @@
+[
+  {
+    "id": "job_001",
+    "title": "Web3 Content Writer",
+    "company": "Base Ecosystem Startup",
+    "requirements": ["web3", "writing", "twitter"],
+    "description": "Write educational posts and announcements for a Web3 product.",
+    "apply_instructions": "Send a short intro and 2 writing samples."
+  },
+  {
+    "id": "job_002",
+    "title": "Junior Security Analyst Intern",
+    "company": "Remote Security Team",
+    "requirements": ["basic cybersecurity", "log analysis", "communication"],
+    "description": "Help triage alerts and document findings.",
+    "apply_instructions": "Email resume and a short note about your interest in security."
+  },
+  {
+    "id": "job_003",
+    "title": "Community Manager",
+    "company": "Crypto Protocol",
+    "requirements": ["community", "twitter", "web3", "communication"],
+    "description": "Manage community, write updates, coordinate campaigns.",
+    "apply_instructions": "Apply with your best community work and a short plan."
+  }
+]

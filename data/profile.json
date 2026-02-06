@@ -1,0 +1,10 @@
+{
+  "name": "Femi",
+  "role": "Web3 content writer and cybersecurity student",
+  "skills": ["Content writer", "researcher", "community and content manager", "basic cybersecurity", "web3"],
+  "preferences": {
+    "job_types": ["remote", "contract", "part-time"],
+    "focus": ["web3", "security", "content"]
+  },
+  "portfolio": ["https://x.com/0xfemyn_femyn"]
+}

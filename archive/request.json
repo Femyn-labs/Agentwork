@@ -1,0 +1,32 @@
+{
+  "profile": {
+    "name": "Femi",
+    "role": "Web3 content writer and cybersecurity student",
+    "skills": ["writing", "research", "twitter growth", "basic cybersecurity", "web3"],
+    "preferences": {
+      "job_types": ["remote", "contract", "part-time"],
+      "focus": ["web3", "security", "content"]
+    },
+    "portfolio": ["https://x.com/yourhandle"]
+  },
+  "jobs": [
+    {
+      "id": "job_001",
+      "title": "Web3 Content Writer",
+      "company": "Base Ecosystem Startup",
+      "requirements": ["web3", "writing", "twitter"],
+      "description": "Write educational posts and announcements for a Web3 product.",
+      "apply_instructions": "Send a short intro and 2 writing samples."
+    },
+    {
+      "id": "job_002",
+      "title": "Junior Security Analyst Intern",
+      "company": "Remote Security Team",
+      "requirements": ["basic cybersecurity", "log analysis", "communication"],
+      "description": "Help triage alerts and document findings.",
+      "apply_instructions": "Email resume and a short note about your interest in security."
+    }
+  ],
+  "top_n": 2,
+  "save_file": true
+}
